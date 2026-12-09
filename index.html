@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nera — Belajar AI dari Nol &amp; Jasa Kreatif AI</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230F0F0F'/%3E%3Cg transform='translate(56,56) scale(0.78)'%3E%3Cpath fill='%23FFFAFA' d='M 485.91 22.71 C 483.65 23.16, 481.67 22.26, 479.13 24.06 C 467.40 32.42, 433.42 59.84, 415.48 72.82 C 397.53 85.80, 383.20 94.94, 371.46 101.94 C 360.11 108.71, 352.61 112.21, 345.05 114.81 C 337.49 117.40, 331.73 117.97, 326.09 117.52 C 320.45 117.06, 315.37 114.69, 311.19 112.10 C 307.01 109.50, 303.63 107.86, 301.03 101.94 C 295.05 88.28, 281.85 43.70, 275.30 30.16 C 272.06 23.46, 266.61 22.03, 261.76 20.68 C 256.90 19.32, 250.81 19.66, 246.18 22.03 C 241.55 24.40, 237.03 27.52, 233.99 34.90 C 227.11 51.60, 211.19 104.54, 204.87 122.26 C 201.71 131.12, 201.42 133.48, 196.07 141.22 C 189.75 150.36, 178.35 166.84, 166.95 177.11 C 155.55 187.38, 147.08 194.49, 127.67 202.84 C 105.89 212.21, 53.75 226.32, 36.25 233.31 C 28.83 236.28, 27.22 240.99, 22.71 244.83 L 20.68 261.76 C 24.06 266.50, 23.64 272.80, 30.84 275.98 C 49.23 284.10, 110.18 302.27, 131.06 310.51 C 143.26 315.33, 148.78 320.11, 156.11 325.41 C 163.45 330.72, 169.43 336.47, 175.08 342.34 C 180.72 348.21, 185.69 354.42, 189.97 360.63 C 194.26 366.83, 197.34 370.39, 200.81 379.59 C 208.15 399.00, 226.77 458.93, 233.99 477.10 C 236.54 483.52, 239.63 486.24, 244.15 488.61 C 248.66 490.98, 255.44 490.42, 261.08 491.32 C 265.82 488.16, 272.16 488.86, 275.30 481.84 C 283.43 463.67, 301.82 402.84, 309.84 382.30 C 314.30 370.85, 317.51 366.61, 323.38 358.59 C 329.25 350.58, 335.23 342.34, 345.05 334.22 C 354.87 326.09, 363.87 317.70, 382.30 309.84 C 403.97 300.58, 457.46 285.46, 475.07 278.69 C 481.78 276.10, 485.12 273.16, 487.94 269.21 C 490.76 265.25, 492.56 260.06, 492.00 254.98 C 491.44 249.91, 487.03 244.15, 484.55 238.73 C 459.49 229.48, 423.72 217.40, 409.38 210.97 C 403.09 208.14, 401.26 204.42, 398.55 200.13 C 395.84 195.84, 393.81 190.20, 393.13 185.23 C 392.45 180.27, 392.57 176.66, 394.48 170.34 C 396.40 164.02, 398.93 157.09, 404.64 147.31 C 411.30 135.91, 420.44 121.24, 434.44 101.94 C 448.43 82.64, 479.47 44.15, 488.61 31.51 C 490.05 29.52, 489.07 27.90, 489.29 26.09 L 485.91 22.71 Z'/%3E%3Cellipse cx='244' cy='232' rx='21' ry='40' fill='%230F0F0F'/%3E%3Cellipse cx='329' cy='232' rx='21' ry='40' fill='%230F0F0F'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            nera: {
+              snow: '#FFFAFA',
+              ink: '#0F0F0F',
+              paper: '#F4F1EE',
+              stone: '#EAE6E1',
+              charcoal: '#1D1D1D',
+              muted: '#57534E',
+            }
+          },
+          fontFamily: {
+            display: ['"Bricolage Grotesque"', 'Inter', 'system-ui', 'sans-serif'],
+            script: ['"Caveat"', 'cursive'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html, body {
+      background-color: #FFFAFA;
+      color: #0F0F0F;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      overflow-x: clip; /* clip tidak merusak header sticky */
+    }
+    .font-display {
+      font-family: 'Bricolage Grotesque', 'Inter', system-ui, sans-serif;
+    }
+    .font-script {
+      font-family: 'Caveat', cursive;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .sticky-bar {
+      transition: transform 260ms ease-out;
+      will-change: transform;
+      background: rgba(255, 250, 250, 0.86);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(15, 15, 15, 0.08);
+    }
+    .header-hidden {
+      transform: translateY(-100%);
+    }
+    .ink-border {
+      border: 1.5px solid rgba(15, 15, 15, 0.12);
+    }
+    .card-lift {
+      transition: transform 200ms ease-out, box-shadow 200ms ease-out, border-color 200ms ease-out;
+    }
+    .card-lift:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 32px rgba(15, 15, 15, 0.08);
+    }
+    .btn-press {
+      transition: transform 150ms ease-out, background-color 150ms ease-out, color 150ms ease-out;
+    }
+    .btn-press:active {
+      transform: scale(0.97);
+    }
+    *:focus-visible {
+      outline: 2px solid #0F0F0F;
+      outline-offset: 2px;
+    }
+    /* Nera interactive mascot logo */
+    .nera-logo {
+      overflow: visible;
+      display: block;
+    }
+    .nera-eyes {
+      transition: transform 0.12s ease-out;
+    }
+    .nera-blink {
+      transform-origin: 286px 232px;
+      animation: nblink 4.5s infinite;
+    }
+    @keyframes nblink {
+      0%, 94%, 100% { transform: scaleY(1); }
+      97% { transform: scaleY(0.1); }
+    }
+    .v-hitam .nb { fill: #0F0F0F; }
+    .v-hitam .ne { fill: #FFFAFA; }
+    .v-putih .nb { fill: #FFFAFA; }
+    .v-putih .ne { fill: #0F0F0F; }
+
+    /* Media skeleton */
+    .media-skeleton {
+      background: linear-gradient(90deg, #EAE6E1 25%, #F4F1EE 50%, #EAE6E1 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.6s infinite;
+    }
+    @keyframes shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+    .modal-backdrop {
+      background: rgba(15, 15, 15, 0.78);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .spin-slow {
+      animation: spinSlow 24s linear infinite;
+    }
+    @keyframes spinSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body class="bg-nera-snow text-nera-ink antialiased selection:bg-nera-ink selection:text-nera-snow">
+
+  <!-- STICKY TOP NAVBAR (Reference Layout: Brand Left, Links Center, Pill CTA Right) -->
+  <header id="siteHeader" class="sticky-bar sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[76px] flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0" aria-label="Nera Beranda">
+        <span class="w-9 h-9 flex items-center justify-center">
+          <span class="nera-logo-slot w-full h-full" data-variant="v-hitam"></span>
+        </span>
+        <div class="leading-none">
+          <span class="font-display font-extrabold text-xl tracking-tight block text-nera-ink">NERA</span>
+          <span class="font-mono text-[10px] tracking-[0.16em] uppercase text-nera-muted block mt-0.5">AI STUDIO</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 font-mono text-xs font-medium tracking-wider uppercase text-nera-muted" aria-label="Navigasi Utama">
+        <a href="#tentang" class="hover:text-nera-ink transition-colors py-2">Tentang</a>
+        <a href="#portofolio" class="hover:text-nera-ink transition-colors py-2">Karya</a>
+        <a href="#jasa" class="hover:text-nera-ink transition-colors py-2">Jasa</a>
+        <a href="#kelas" class="hover:text-nera-ink transition-colors py-2">Kelas AI</a>
+        <a href="#faq" class="hover:text-nera-ink transition-colors py-2">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button
+          type="button"
+          data-open-order="kelas"
+          class="btn-press hidden sm:inline-flex items-center gap-2.5 px-5 py-2.5 min-h-[44px] rounded-full bg-nera-ink hover:bg-nera-charcoal text-nera-snow font-mono text-xs font-semibold tracking-wider uppercase shadow-sm"
+        >
+          <span>Daftar Kelas 149rb</span>
+          <span class="w-4 h-4 rounded-full bg-nera-snow text-nera-ink flex items-center justify-center">
+            <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+          </span>
+        </button>
+
+        <button
+          id="mobileMenuBtn"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-nera-paper ink-border text-nera-ink"
+        >
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-black/10 bg-nera-snow px-4 pt-3 pb-5 space-y-1">
+      <a href="#tentang" class="mobile-nav-link block px-3 py-3 rounded-xl text-sm font-semibold text-nera-ink hover:bg-nera-paper">Tentang Nera</a>
+      <a href="#portofolio" class="mobile-nav-link block px-3 py-3 rounded-xl text-sm font-semibold text-nera-ink hover:bg-nera-paper">Karya Pilihan</a>
+      <a href="#jasa" class="mobile-nav-link block px-3 py-3 rounded-xl text-sm font-semibold text-nera-ink hover:bg-nera-paper">Layanan Jasa</a>
+      <a href="#kelas" class="mobile-nav-link block px-3 py-3 rounded-xl text-sm font-semibold text-nera-ink hover:bg-nera-paper">Kelas AI Nera (149rb)</a>
+      <a href="#faq" class="mobile-nav-link block px-3 py-3 rounded-xl text-sm font-semibold text-nera-ink hover:bg-nera-paper">FAQ</a>
+      <button
+        type="button"
+        data-open-order="kelas"
+        class="btn-press mt-2 w-full inline-flex items-center justify-center gap-2 px-4 py-3.5 min-h-[48px] rounded-full bg-nera-ink text-nera-snow text-sm font-semibold"
+      >
+        <span>Daftar Kelas AI — Rp 149.000</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="relative">
+    <!-- SECTION 1: HERO EDITORIAL SPLIT (Reference: Bold Stacked Display + Script Accent + Arch Media Block) -->
+    <section class="relative pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-14 lg:pb-20 overflow-hidden">
+      <!-- Organic monochrome background blob -->
+      <div class="pointer-events-none absolute -left-24 top-24 w-72 h-72 rounded-full bg-nera-paper/90 blur-2xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-12 gap-3 sm:gap-6 lg:gap-8 items-center">
+          <!-- Left Editorial Typography -->
+          <div class="col-span-7 relative z-10 min-w-0">
+            <!-- Decorative playful star icon (reference top-left asterisk) -->
+            <div class="inline-flex items-center gap-1.5 sm:gap-3 mb-3 sm:mb-4">
+              <span class="w-5 h-5 sm:w-8 sm:h-8 shrink-0 inline-flex items-center justify-center">
+                <span class="nera-logo-slot w-full h-full" data-variant="v-hitam"></span>
+              </span>
+              <span class="font-mono text-[8px] sm:text-xs tracking-[0.08em] sm:tracking-[0.14em] uppercase px-2 sm:px-3 py-0.5 sm:py-1 rounded-full bg-nera-paper ink-border text-nera-ink font-semibold">
+                Platform Belajar AI dari Nol
+              </span>
+            </div>
+
+            <h1 class="font-display font-extrabold uppercase text-[clamp(21px,6.2vw,46px)] lg:text-[clamp(44px,7.2vw,84px)] leading-[0.92] tracking-[-0.03em] text-nera-ink">
+              BELAJAR AI<br>
+              DARI NOL<br>
+              <span class="inline-flex flex-wrap items-baseline gap-x-1.5 sm:gap-x-3">
+                <span>YANG</span>
+                <span class="font-script normal-case font-bold text-[clamp(26px,7.6vw,56px)] lg:text-[clamp(56px,8.5vw,102px)] leading-[0.8] tracking-normal text-nera-ink/85 -rotate-2 inline-block">
+                  Nyata!
+                </span>
+              </span>
+            </h1>
+
+            <p class="mt-3 sm:mt-6 text-[11px] sm:text-sm lg:text-base leading-relaxed text-nera-muted max-w-lg">
+              <strong class="text-nera-ink font-semibold">Nera</strong> membantu kamu menguasai AI untuk membuat video konten media sosial, desain poster bisnis, hingga website dengan mudah. Mau belajar mandiri di <strong class="text-nera-ink font-semibold">Kelas AI Nera</strong> atau terima beres lewat jasa? Tinggal pilih.
+            </p>
+
+            <!-- Hero CTAs (Reference: Solid Pill CTA + Ghost Text Action) -->
+            <div class="mt-4 sm:mt-7 flex flex-wrap items-center gap-2 sm:gap-4">
+              <a
+                href="#portofolio"
+                class="btn-press inline-flex items-center gap-1.5 sm:gap-3 px-3 sm:px-6 py-2 sm:py-3.5 min-h-[36px] sm:min-h-[48px] rounded-full bg-nera-ink hover:bg-nera-charcoal text-nera-snow font-mono text-[9px] sm:text-xs font-semibold tracking-wider uppercase shadow-md"
+              >
+                <span>Lihat Karya</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 sm:w-4 sm:h-4"></i>
+              </a>
+
+              <button
+                type="button"
+                data-open-order="kelas"
+                class="btn-press inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-5 py-2 sm:py-3.5 min-h-[36px] sm:min-h-[48px] rounded-full bg-nera-paper hover:bg-nera-stone ink-border text-nera-ink font-mono text-[9px] sm:text-xs font-semibold tracking-wider uppercase"
+              >
+                <span>Kelas AI 149rb</span>
+                <i data-lucide="arrow-down-right" class="w-3 h-3 sm:w-4 sm:h-4"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Arch Visual Stage (Reference: Bold Shape + Media + Circular Stamp Badge) -->
+          <div class="col-span-5 relative min-w-0">
+            <!-- Outer Monochrome Arch Frame -->
+            <div class="relative rounded-[18px] sm:rounded-[32px] bg-nera-ink p-1.5 sm:p-5 text-nera-snow shadow-2xl">
+              <!-- Top switcher pills inside arch -->
+              <div class="flex items-center justify-center sm:justify-between gap-2 px-0.5 sm:px-2 pt-1 sm:pt-2 pb-1.5 sm:pb-3">
+                <div class="hidden sm:flex items-center gap-2 min-w-0">
+                  <span class="w-7 h-7 shrink-0">
+                    <span class="nera-logo-slot w-full h-full" data-variant="v-putih"></span>
+                  </span>
+                  <p id="heroVideoLabel" class="font-mono text-[11px] text-nera-snow/85 truncate">Video Talking Head AI</p>
+                </div>
+                <div class="inline-flex rounded-full bg-white/10 p-0.5 shrink-0">
+                  <button
+                    type="button"
+                    data-hero-vid="0"
+                    class="hero-vid-btn px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full text-[8px] sm:text-[10px] font-mono font-semibold bg-nera-snow text-nera-ink transition-colors"
+                  >
+                    Talking Head
+                  </button>
+                  <button
+                    type="button"
+                    data-hero-vid="1"
+                    class="hero-vid-btn px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full text-[8px] sm:text-[10px] font-mono font-semibold text-nera-snow/75 hover:text-nera-snow transition-colors"
+                  >
+                    Stickman
+                  </button>
+                </div>
+              </div>
+
+              <!-- Real Cloudinary Video Preview -->
+              <div class="relative aspect-[3/4] sm:aspect-[4/3] w-full rounded-[13px] sm:rounded-[22px] overflow-hidden bg-nera-charcoal">
+                <video
+                  id="heroPreviewVideo"
+                  src="https://res.cloudinary.com/dcvxupwjd/video/upload/v1796784328/ebe91f06-3971-4720-8eef-8f69154e7719_n4ycyb.webm"
+                  poster="https://res.cloudinary.com/dcvxupwjd/video/upload/v1796784328/ebe91f06-3971-4720-8eef-8f69154e7719_n4ycyb.jpg"
+                  class="w-full h-full object-cover"
+                  autoplay
+                  loop
+                  muted
+                  playsinline
+                  preload="metadata"
+                ></video>
+
+                <span class="absolute top-1.5 left-1.5 sm:top-3 sm:left-3 font-mono text-[7px] sm:text-[10px] uppercase tracking-wider px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full bg-black/75 text-nera-snow border border-white/15">
+                  100% AI Generated
+                </span>
+                <div class="absolute inset-x-0 bottom-0 p-1.5 sm:p-3 bg-gradient-to-t from-black/80 via-black/25 to-transparent flex items-center justify-end">
+                  <button
+                    id="heroWatchSoundBtn"
+                    type="button"
+                    aria-label="Putar video bersuara" class="btn-press inline-flex items-center gap-1.5 px-2 sm:px-3.5 py-1.5 min-h-[30px] sm:min-h-[36px] rounded-full bg-nera-snow text-nera-ink text-xs font-bold hover:bg-nera-paper shadow-md"
+                  >
+                    <i data-lucide="volume-2" class="w-3.5 h-3.5"></i>
+                    <span class="hidden sm:inline">Putar Bersuara</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Circular Stamp Badge (Reference: "CREATIVE WITH PURPOSE" circle overlapping bottom-left) -->
+            <div class="hidden sm:flex absolute -bottom-5 -left-6 w-24 h-24 rounded-full bg-nera-paper ink-border shadow-md flex-col items-center justify-center text-center p-2 rotate-[-8deg]">
+              <span class="font-mono text-[9px] font-bold uppercase tracking-wider leading-tight text-nera-ink">KREATIF<br>DENGAN<br>AI</span>
+              <span class="mt-1 w-2 h-2 rounded-full bg-nera-ink"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: ABOUT / APA ITU NERA (Reference: 3-Column Rounded Card "HI, I'M ALEX") -->
+    <section id="tentang" class="py-6 sm:py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-[32px] bg-nera-paper ink-border p-6 sm:p-8 lg:p-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <!-- Left Visual Card (Interactive Nera Mascot Stage) -->
+            <div class="lg:col-span-4">
+              <div class="rounded-2xl bg-nera-ink text-nera-snow p-6 sm:p-8 aspect-[4/3] flex flex-col items-center justify-center text-center gap-3 relative overflow-hidden">
+                <div class="w-28 h-28 sm:w-32 sm:h-32 flex items-center justify-center">
+                  <span class="nera-logo-slot w-full h-full" data-variant="v-putih"></span>
+                </div>
+                <p class="font-mono text-[11px] uppercase tracking-widest text-nera-snow/70">Gerakkan Kursor Kamu</p>
+              </div>
+            </div>
+
+            <!-- Middle Bio Copy -->
+            <div class="lg:col-span-5 space-y-3">
+              <p class="font-display font-extrabold uppercase text-2xl sm:text-3xl leading-[1.05] text-nera-ink">
+                HALO, INI NERA.
+              </p>
+              <p class="font-display font-bold uppercase text-sm sm:text-base tracking-wide text-nera-muted">
+                PLATFORM BELAJAR AI &amp; KREATIF DIGITAL
+              </p>
+              <p class="text-sm text-nera-muted leading-relaxed pt-1">
+                Nera hadir untuk siapa saja yang ingin belajar AI dari nol tanpa ribet istilah teknis. Dari membuat video konten media sosial, poster jualan bisnis, sampai merakit website portofolio sendiri—semua dipelajari lewat praktik langsung.
+              </p>
+              <p class="font-script text-3xl text-nera-ink pt-1">Nera &#9825;</p>
+            </div>
+
+            <!-- Right Capability List (Reference: Vertical Divider + Circular Icon List) -->
+            <div class="lg:col-span-3 lg:border-l lg:border-black/10 lg:pl-7 space-y-3.5">
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-nera-ink text-nera-snow flex items-center justify-center shrink-0">
+                  <i data-lucide="clapperboard" class="w-4 h-4"></i>
+                </span>
+                <span class="text-sm font-semibold text-nera-ink">Video AI Media Sosial</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-nera-ink text-nera-snow flex items-center justify-center shrink-0">
+                  <i data-lucide="image" class="w-4 h-4"></i>
+                </span>
+                <span class="text-sm font-semibold text-nera-ink">Poster &amp; Gambar Bisnis</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-nera-ink text-nera-snow flex items-center justify-center shrink-0">
+                  <i data-lucide="globe" class="w-4 h-4"></i>
+                </span>
+                <span class="text-sm font-semibold text-nera-ink">Website Portofolio UMKM</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-nera-ink text-nera-snow flex items-center justify-center shrink-0">
+                  <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                </span>
+                <span class="text-sm font-semibold text-nera-ink">Kelas AI dari Nol</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-8 h-8 rounded-full bg-nera-ink text-nera-snow flex items-center justify-center shrink-0">
+                  <i data-lucide="sparkles" class="w-4 h-4"></i>
+                </span>
+                <span class="text-sm font-semibold text-nera-ink">Jasa Terima Beres</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SELECTED WORKS / KARYA PILIHAN (Reference: High-Contrast Solid Dark Container with Light Rounded Cards + Arrow Circles) -->
+    <section id="portofolio" class="py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative rounded-[32px] bg-nera-ink text-nera-snow p-6 sm:p-8 lg:p-10 shadow-xl">
+          <!-- Header row -->
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-7">
+            <div class="flex items-center gap-3">
+              <h2 class="font-display font-extrabold uppercase text-2xl sm:text-3xl tracking-tight text-nera-snow">
+                KARYA PILIHAN
+              </h2>
+              <span class="hidden sm:inline-block font-mono text-[11px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-white/10 text-nera-snow/80">
+                Portofolio Asli
+              </span>
+            </div>
+
+            <!-- Interactive Filter Pills -->
+            <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter Karya Pilihan">
+              <button type="button" role="tab" aria-selected="true" data-filter="all" class="portfolio-tab btn-press px-4 py-2 min-h-[40px] rounded-full font-mono text-xs font-semibold uppercase tracking-wider bg-nera-snow text-nera-ink">
+                Semua (6)
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="video" class="portfolio-tab btn-press px-4 py-2 min-h-[40px] rounded-full font-mono text-xs font-semibold uppercase tracking-wider bg-white/10 text-nera-snow/80 hover:bg-white/20">
+                Video AI (2)
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="poster" class="portfolio-tab btn-press px-4 py-2 min-h-[40px] rounded-full font-mono text-xs font-semibold uppercase tracking-wider bg-white/10 text-nera-snow/80 hover:bg-white/20">
+                Poster (3)
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-filter="website" class="portfolio-tab btn-press px-4 py-2 min-h-[40px] rounded-full font-mono text-xs font-semibold uppercase tracking-wider bg-white/10 text-nera-snow/80 hover:bg-white/20">
+                Website (1)
+              </button>
+            </div>
+          </div>
+
+          <!-- Cards Grid (Reference: White cards inside bold container with circular arrow button bottom-right) -->
+          <div id="portfolioGrid" class="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 2-COLUMN SPLIT (Reference: Left "BRAND SERVICES" + Right "EXPERIENCE BY THE NUMBERS" adapted to Jasa Nera + Kelas AI Nera Spotlight) -->
+    <section id="jasa" class="py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+
+          <!-- LEFT: LAYANAN JASA TERIMA BERES (Reference: BRAND SERVICES card) -->
+          <div class="lg:col-span-6 rounded-[32px] bg-nera-paper ink-border p-6 sm:p-8 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-2">
+                <h2 class="font-display font-extrabold uppercase text-2xl sm:text-3xl tracking-tight text-nera-ink">
+                  LAYANAN JASA
+                </h2>
+                <span class="font-mono text-[11px] uppercase tracking-wider px-3 py-1 rounded-full bg-nera-snow ink-border text-nera-muted">
+                  Terima Beres
+                </span>
+              </div>
+              <p class="text-sm text-nera-muted mb-7">
+                Belum sempat belajar sendiri? Serahkan pembuatan konten dan website bisnismu langsung ke Nera.
+              </p>
+
+              <div class="space-y-4">
+                <!-- Service 1: Poster -->
+                <div class="rounded-2xl bg-nera-snow ink-border p-4 sm:p-5 flex items-start justify-between gap-4 card-lift">
+                  <div class="flex items-start gap-3.5">
+                    <span class="w-10 h-10 rounded-full bg-nera-ink text-nera-snow flex items-center justify-center shrink-0 mt-0.5">
+                      <i data-lucide="palette" class="w-5 h-5"></i>
+                    </span>
+                    <div>
+                      <h3 class="font-display font-bold text-base sm:text-lg text-nera-ink">Jasa Pembuatan Poster</h3>
+                      <p class="text-xs sm:text-sm text-nera-muted mt-0.5 leading-relaxed">
+                        Poster konten sosmed, iklan kuliner/produk, promo &amp; pengumuman.
+                      </p>
+                      <p class="font-mono text-sm font-bold text-nera-ink mt-2 tabular-nums">
+                        Mulai Rp 15.000 <span class="font-sans font-normal text-xs text-nera-muted">/ poster design</span>
+                      </p>
+                    </div>
+                  </div>
+                  <button type="button" data-open-order="poster" aria-label="Pesan Jasa Poster" class="btn-press w-10 h-10 rounded-full bg-nera-paper hover:bg-nera-ink hover:text-nera-snow ink-border flex items-center justify-center shrink-0">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+
+                <!-- Service 2: Video AI -->
+                <div class="rounded-2xl bg-nera-snow ink-border p-4 sm:p-5 flex items-start justify-between gap-4 card-lift">
+                  <div class="flex items-start gap-3.5">
+                    <span class="w-10 h-10 rounded-full bg-nera-ink text-nera-snow flex items-center justify-center shrink-0 mt-0.5">
+                      <i data-lucide="video" class="w-5 h-5"></i>
+                    </span>
+                    <div>
+                      <h3 class="font-display font-bold text-base sm:text-lg text-nera-ink">Jasa Video AI Sosmed</h3>
+                      <p class="text-xs sm:text-sm text-nera-muted mt-0.5 leading-relaxed">
+                        Video konten media sosial via AI generate (harga tergantung konsep videonya).
+                      </p>
+                      <p class="font-mono text-sm font-bold text-nera-ink mt-2 tabular-nums">
+                        Mulai Rp 50.000 <span class="font-sans font-normal text-xs text-nera-muted">/ project</span>
+                      </p>
+                    </div>
+                  </div>
+                  <button type="button" data-open-order="video" aria-label="Pesan Jasa Video AI" class="btn-press w-10 h-10 rounded-full bg-nera-paper hover:bg-nera-ink hover:text-nera-snow ink-border flex items-center justify-center shrink-0">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+
+                <!-- Service 3: Website UMKM -->
+                <div class="rounded-2xl bg-nera-snow ink-border p-4 sm:p-5 flex items-start justify-between gap-4 card-lift">
+                  <div class="flex items-start gap-3.5">
+                    <span class="w-10 h-10 rounded-full bg-nera-ink text-nera-snow flex items-center justify-center shrink-0 mt-0.5">
+                      <i data-lucide="layout-template" class="w-5 h-5"></i>
+                    </span>
+                    <div>
+                      <h3 class="font-display font-bold text-base sm:text-lg text-nera-ink">Jasa Website Portofolio UMKM</h3>
+                      <p class="text-xs sm:text-sm text-nera-muted mt-0.5 leading-relaxed">
+                        Website portofolio untuk UMKM kecil (harga tergantung kapasitas bisnisnya).
+                      </p>
+                      <p class="font-mono text-sm font-bold text-nera-ink mt-2 tabular-nums">
+                        Mulai Rp 350.000 <span class="font-sans font-normal text-xs text-nera-muted">/ website</span>
+                      </p>
+                    </div>
+                  </div>
+                  <button type="button" data-open-order="website" aria-label="Pesan Jasa Website UMKM" class="btn-press w-10 h-10 rounded-full bg-nera-paper hover:bg-nera-ink hover:text-nera-snow ink-border flex items-center justify-center shrink-0">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: PRODUK BINTANG — KELAS AI NERA (Reference: 2x2 Big Number Tiles + CTA) -->
+          <div id="kelas" class="lg:col-span-6 rounded-[32px] bg-nera-snow ink-border p-6 sm:p-8 flex flex-col justify-between gap-6 relative overflow-hidden">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+                <h2 class="font-display font-extrabold uppercase text-2xl sm:text-3xl tracking-tight text-nera-ink">
+                  KELAS AI NERA
+                </h2>
+                <span class="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-nera-ink text-nera-snow">
+                  <i data-lucide="star" class="w-3 h-3 fill-current"></i>
+                  Produk Bintang
+                </span>
+              </div>
+              <p class="text-sm text-nera-muted mb-6">
+                Belajar langsung bikin video AI, poster bisnis, dan website sendiri dari nol—jauh lebih hemat untuk jangka panjang.
+              </p>
+
+              <!-- 2x2 Big Metric Tiles (Reference: EXPERIENCE BY THE NUMBERS layout) -->
+              <div class="grid grid-cols-2 gap-3.5">
+                <div class="rounded-2xl bg-nera-ink text-nera-snow p-5 flex flex-col justify-between">
+                  <span class="font-mono text-xs line-through text-nera-snow/55 tabular-nums">Rp 349.000</span>
+                  <p class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight mt-1 tabular-nums">149rb</p>
+                  <p class="font-mono text-[11px] uppercase tracking-wider text-nera-snow/75 mt-2">Harga Promo (-57%)</p>
+                </div>
+
+                <div class="rounded-2xl bg-nera-paper ink-border p-5 flex flex-col justify-between">
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-nera-muted">Kurikulum</span>
+                  <p class="font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-nera-ink mt-1 tabular-nums">3 Pilar</p>
+                  <p class="text-xs text-nera-muted mt-2">Video, Poster &amp; Website</p>
+                </div>
+
+                <div class="rounded-2xl bg-nera-paper ink-border p-5 flex flex-col justify-between">
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-nera-muted">Level</span>
+                  <p class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight text-nera-ink mt-1">Dari Nol</p>
+                  <p class="text-xs text-nera-muted mt-2">Tanpa syarat jago teknis</p>
+                </div>
+
+                <div class="rounded-2xl bg-nera-stone ink-border p-5 flex flex-col justify-between">
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-nera-muted">Hemat</span>
+                  <p class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight text-nera-ink mt-1 tabular-nums">200rb</p>
+                  <p class="text-xs text-nera-muted mt-2">Diskon langsung hari ini</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-3 pt-2">
+              <button
+                type="button"
+                data-open-order="kelas"
+                class="btn-press w-full inline-flex items-center justify-center gap-3 px-6 py-4 min-h-[54px] rounded-full bg-nera-ink hover:bg-nera-charcoal text-nera-snow font-mono text-xs sm:text-sm font-bold uppercase tracking-wider shadow-lg"
+              >
+                <span>Daftar Kelas AI Nera — Rp 149.000</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              <p class="text-center text-xs text-nera-muted">
+                Lebih hemat dari pesan 1 website UMKM (mulai Rp 350.000)—bisa bikin sendiri berkali-kali!
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: 3-CARD FAQ ROW (Reference: "CLIENT LOVE" 3-card row adapted to honest beginner Q&A) -->
+    <section id="faq" class="py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center gap-2.5 mb-6">
+          <h2 class="font-display font-extrabold uppercase text-2xl sm:text-3xl tracking-tight text-nera-ink">
+            PERTANYAAN UMUM
+          </h2>
+          <span class="w-6 h-6 inline-flex items-center justify-center">
+            <span class="nera-logo-slot w-full h-full" data-variant="v-hitam"></span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <article class="rounded-2xl bg-nera-paper ink-border p-6 flex flex-col justify-between gap-4">
+            <div class="space-y-2.5">
+              <span class="font-mono text-xs font-bold text-nera-ink">01 / PEMULA</span>
+              <h3 class="font-display font-bold text-lg text-nera-ink leading-snug">
+                Benar-benar bisa ikut dari nol?
+              </h3>
+              <p class="text-sm text-nera-muted leading-relaxed">
+                Bisa banget. Materi Kelas AI Nera dirancang bertahap dari dasar sampai kamu bisa menghasilkan video konten, poster bisnis, dan website sendiri tanpa pengalaman desain atau coding.
+              </p>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-nera-paper ink-border p-6 flex flex-col justify-between gap-4">
+            <div class="space-y-2.5">
+              <span class="font-mono text-xs font-bold text-nera-ink">02 / HARGA JASA</span>
+              <h3 class="font-display font-bold text-lg text-nera-ink leading-snug">
+                Kenapa harga jasa tertulis "mulai dari"?
+              </h3>
+              <p class="text-sm text-nera-muted leading-relaxed">
+                Supaya tetap adil untuk semua skala kebutuhan. Poster mulai Rp 15.000/desain, video AI mulai Rp 50.000 sesuai konsep, dan website UMKM mulai Rp 350.000 mengikuti kapasitas bisnisnya.
+              </p>
+            </div>
+          </article>
+
+          <article class="rounded-2xl bg-nera-paper ink-border p-6 flex flex-col justify-between gap-4">
+            <div class="space-y-2.5">
+              <span class="font-mono text-xs font-bold text-nera-ink">03 / PILIH MANA</span>
+              <h3 class="font-display font-bold text-lg text-nera-ink leading-snug">
+                Lebih cocok ikut Kelas atau Jasa?
+              </h3>
+              <p class="text-sm text-nera-muted leading-relaxed">
+                Kalau ingin hemat jangka panjang dan bisa produksi konten kapan saja, pilih <strong class="text-nera-ink">Kelas AI Nera (Rp 149rb)</strong>. Kalau sedang sibuk dan butuh cepat beres, pilih layanan jasa.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: BOTTOM BANNER CTA + FOOTER (Reference: "LET'S BUILD Something Amazing!" + Center Emblem Circle + Right Dark CTA Card) -->
+    <section class="pt-6 pb-14 sm:pt-10 sm:pb-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-[32px] bg-nera-paper ink-border p-6 sm:p-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <!-- Left Headline -->
+            <div class="lg:col-span-5 space-y-3">
+              <h2 class="font-display font-extrabold uppercase text-[clamp(36px,4.8vw,56px)] leading-[0.92] tracking-[-0.025em] text-nera-ink">
+                YUK BIKIN
+                <span class="block font-script normal-case font-bold text-[clamp(44px,5.5vw,64px)] leading-[0.95] text-nera-ink/85 -rotate-1 mt-1">
+                  Karya AI Pertamamu!
+                </span>
+              </h2>
+              <p class="text-xs sm:text-sm text-nera-muted pt-2">
+                Platform belajar AI dari nol &amp; jasa kreatif digital untuk kreator dan UMKM Indonesia.
+              </p>
+            </div>
+
+            <!-- Center Interactive Mascot Circle (Reference: Sun Emblem Circle) -->
+            <div class="lg:col-span-3 flex justify-center">
+              <div class="w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-nera-ink p-7 flex items-center justify-center shadow-lg">
+                <span class="nera-logo-slot w-full h-full" data-variant="v-putih"></span>
+              </div>
+            </div>
+
+            <!-- Right Solid Dark CTA Card (Reference: Pink "HAVE A PROJECT IN MIND?" Card) -->
+            <div class="lg:col-span-4">
+              <div class="rounded-2xl bg-nera-ink text-nera-snow p-6 space-y-4">
+                <h3 class="font-display font-extrabold uppercase text-xl leading-tight">
+                  SIAP MULAI BERSAMA NERA?
+                </h3>
+                <p class="text-xs sm:text-sm text-nera-snow/75 leading-relaxed">
+                  Ambil promo Kelas AI Nera Rp 149.000 atau konsultasikan kebutuhan poster, video, dan website UMKM-mu sekarang.
+                </p>
+                <button
+                  type="button"
+                  data-open-order="kelas"
+                  class="btn-press w-full inline-flex items-center justify-center gap-2.5 px-5 py-3.5 min-h-[48px] rounded-full bg-nera-snow hover:bg-nera-paper text-nera-ink font-mono text-xs font-bold uppercase tracking-wider"
+                >
+                  <span>Daftar / Pesan Sekarang</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Footer Meta Strip -->
+          <div class="mt-8 pt-6 border-t border-black/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-nera-muted">
+            <div class="flex items-center gap-2">
+              <span class="font-display font-extrabold text-nera-ink">NERA</span>
+              <span>&middot;</span>
+              <span>&copy; 2026 Nera. All rights reserved.</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-5 font-mono text-[11px] uppercase tracking-wider">
+              <a href="#tentang" class="hover:text-nera-ink transition-colors">Tentang</a>
+              <a href="#portofolio" class="hover:text-nera-ink transition-colors">Karya</a>
+              <a href="#jasa" class="hover:text-nera-ink transition-colors">Jasa</a>
+              <a href="#kelas" class="hover:text-nera-ink transition-colors">Kelas AI</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MEDIA LIGHTBOX MODAL (VIDEO & POSTER) -->
+  <div id="mediaModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="mediaModalTitle">
+    <div class="relative w-full max-w-3xl rounded-3xl bg-nera-snow text-nera-ink overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between gap-4 px-5 py-4 border-b border-black/10">
+        <div>
+          <span id="mediaModalBadge" class="font-mono text-[11px] uppercase tracking-wider text-nera-muted"></span>
+          <h3 id="mediaModalTitle" class="font-display font-extrabold text-lg text-nera-ink"></h3>
+        </div>
+        <button id="closeMediaModal" type="button" aria-label="Tutup preview" class="w-10 h-10 rounded-full bg-nera-paper ink-border flex items-center justify-center text-nera-ink hover:bg-nera-ink hover:text-nera-snow transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div id="mediaModalBody" class="bg-nera-ink flex items-center justify-center max-h-[72vh] overflow-auto"></div>
+      <div class="px-5 py-4 bg-nera-paper border-t border-black/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <p id="mediaModalDesc" class="text-xs sm:text-sm text-nera-muted"></p>
+        <button id="mediaModalCta" type="button" class="btn-press shrink-0 px-5 py-2.5 min-h-[42px] rounded-full bg-nera-ink hover:bg-nera-charcoal text-nera-snow font-mono text-xs font-semibold uppercase tracking-wider">
+          Pesan / Pelajari Ini
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ORDER & REGISTRATION MODAL -->
+  <div id="orderModal" class="hidden fixed inset-0 z-50 modal-backdrop flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+    <div class="relative w-full max-w-lg rounded-3xl bg-nera-snow text-nera-ink p-6 sm:p-7 shadow-2xl space-y-5 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4">
+        <div class="space-y-1">
+          <span class="font-mono text-[11px] uppercase tracking-wider text-nera-muted">Mulai Bersama Nera</span>
+          <h3 id="orderModalTitle" class="font-display font-extrabold text-2xl text-nera-ink">Daftar Kelas / Pesan Jasa</h3>
+        </div>
+        <button id="closeOrderModal" type="button" aria-label="Tutup form" class="w-10 h-10 rounded-full bg-nera-paper ink-border flex items-center justify-center text-nera-ink hover:bg-nera-ink hover:text-nera-snow transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="orderForm" class="space-y-4">
+        <div>
+          <label for="orderPackage" class="block font-mono text-[11px] uppercase tracking-wider text-nera-muted mb-1.5">Pilih Program / Layanan</label>
+          <select id="orderPackage" class="w-full rounded-xl bg-nera-paper ink-border px-3.5 py-3 text-sm font-medium text-nera-ink">
+            <option value="kelas">Kelas AI Nera — Rp 149.000 (Diskon dari Rp 349.000)</option>
+            <option value="poster">Jasa Pembuatan Poster — Mulai Rp 15.000/desain</option>
+            <option value="video">Jasa Pembuatan Video AI — Mulai Rp 50.000/project</option>
+            <option value="website">Jasa Pembuatan Website UMKM — Mulai Rp 350.000</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="orderName" class="block font-mono text-[11px] uppercase tracking-wider text-nera-muted mb-1.5">Nama Kamu</label>
+          <input id="orderName" type="text" required placeholder="Contoh: Budi Santoso" class="w-full rounded-xl bg-nera-paper ink-border px-3.5 py-3 text-sm text-nera-ink placeholder:text-stone-400">
+        </div>
+
+        <div>
+          <label for="orderEmail" class="block font-mono text-[11px] uppercase tracking-wider text-nera-muted mb-1.5">Email Kamu</label>
+          <input id="orderEmail" type="email" required autocomplete="email" placeholder="contoh@gmail.com" class="w-full rounded-xl bg-nera-paper ink-border px-3.5 py-3 text-sm text-nera-ink placeholder:text-stone-400">
+        </div>
+
+        <div>
+          <label for="orderNote" class="block font-mono text-[11px] uppercase tracking-wider text-nera-muted mb-1.5">Kebutuhan / Catatan Singkat (Opsional)</label>
+          <textarea id="orderNote" rows="3" placeholder="Contoh: Ingin belajar AI dari nol, atau butuh poster promo kuliner..." class="w-full rounded-xl bg-nera-paper ink-border px-3.5 py-3 text-sm text-nera-ink placeholder:text-stone-400"></textarea>
+        </div>
+
+        <div class="rounded-2xl bg-nera-paper ink-border p-4 space-y-1.5">
+          <p class="font-mono text-[10px] uppercase tracking-wider text-nera-muted">Preview Pesan Siap Kirim</p>
+          <p id="orderPreviewText" class="text-xs text-nera-ink leading-relaxed whitespace-pre-line"></p>
+        </div>
+
+        <button type="submit" class="btn-press w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 min-h-[48px] rounded-full bg-nera-ink hover:bg-nera-charcoal text-nera-snow font-mono text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span id="orderSubmitLabel">Kirim Pendaftaran</span>
+        </button>
+      </form>
+
+      <div id="orderToast" class="hidden rounded-2xl bg-nera-ink text-nera-snow px-4 py-3 text-xs flex items-center gap-2">
+        <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+        <span id="orderToastText">Pendaftaran terkirim! Kami akan membalas ke email kamu.</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // Exact Nera Interactive SVG Logo Markup
+      const NERA_LOGO_SVG = `
+        <svg class="nera-logo w-full h-full" viewBox="0 0 512 511.32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path class="nb" d="M 485.91 22.71 C 483.65 23.16, 481.67 22.26, 479.13 24.06 C 467.40 32.42, 433.42 59.84, 415.48 72.82 C 397.53 85.80, 383.20 94.94, 371.46 101.94 C 360.11 108.71, 352.61 112.21, 345.05 114.81 C 337.49 117.40, 331.73 117.97, 326.09 117.52 C 320.45 117.06, 315.37 114.69, 311.19 112.10 C 307.01 109.50, 303.63 107.86, 301.03 101.94 C 295.05 88.28, 281.85 43.70, 275.30 30.16 C 272.06 23.46, 266.61 22.03, 261.76 20.68 C 256.90 19.32, 250.81 19.66, 246.18 22.03 C 241.55 24.40, 237.03 27.52, 233.99 34.90 C 227.11 51.60, 211.19 104.54, 204.87 122.26 C 201.71 131.12, 201.42 133.48, 196.07 141.22 C 189.75 150.36, 178.35 166.84, 166.95 177.11 C 155.55 187.38, 147.08 194.49, 127.67 202.84 C 105.89 212.21, 53.75 226.32, 36.25 233.31 C 28.83 236.28, 27.22 240.99, 22.71 244.83 L 20.68 261.76 C 24.06 266.50, 23.64 272.80, 30.84 275.98 C 49.23 284.10, 110.18 302.27, 131.06 310.51 C 143.26 315.33, 148.78 320.11, 156.11 325.41 C 163.45 330.72, 169.43 336.47, 175.08 342.34 C 180.72 348.21, 185.69 354.42, 189.97 360.63 C 194.26 366.83, 197.34 370.39, 200.81 379.59 C 208.15 399.00, 226.77 458.93, 233.99 477.10 C 236.54 483.52, 239.63 486.24, 244.15 488.61 C 248.66 490.98, 255.44 490.42, 261.08 491.32 C 265.82 488.16, 272.16 488.86, 275.30 481.84 C 283.43 463.67, 301.82 402.84, 309.84 382.30 C 314.30 370.85, 317.51 366.61, 323.38 358.59 C 329.25 350.58, 335.23 342.34, 345.05 334.22 C 354.87 326.09, 363.87 317.70, 382.30 309.84 C 403.97 300.58, 457.46 285.46, 475.07 278.69 C 481.78 276.10, 485.12 273.16, 487.94 269.21 C 490.76 265.25, 492.56 260.06, 492.00 254.98 C 491.44 249.91, 487.03 244.15, 484.55 238.73 C 459.49 229.48, 423.72 217.40, 409.38 210.97 C 403.09 208.14, 401.26 204.42, 398.55 200.13 C 395.84 195.84, 393.81 190.20, 393.13 185.23 C 392.45 180.27, 392.57 176.66, 394.48 170.34 C 396.40 164.02, 398.93 157.09, 404.64 147.31 C 411.30 135.91, 420.44 121.24, 434.44 101.94 C 448.43 82.64, 479.47 44.15, 488.61 31.51 C 490.05 29.52, 489.07 27.90, 489.29 26.09 L 485.91 22.71 Z"/>
+          <g class="nera-blink">
+            <g class="nera-eyes">
+              <path class="ne" d="M 328.80 191.33 L 330.15 191.33 L 330.83 192.01 L 333.54 192.01 C 333.76 192.23, 333.83 192.49, 334.22 192.68 C 334.67 192.91, 335.68 193.02, 336.25 193.36 C 336.81 193.70, 337.15 194.26, 337.60 194.71 L 338.28 194.71 L 342.34 198.78 L 342.34 199.45 L 343.70 200.81 L 343.70 201.49 L 345.05 202.84 C 345.05 203.07, 344.91 203.25, 345.05 203.52 C 345.28 203.97, 346.18 204.99, 346.40 205.55 C 346.63 206.11, 346.18 206.34, 346.40 206.90 C 346.63 207.47, 347.42 208.03, 347.76 208.94 C 348.10 209.84, 348.21 211.64, 348.44 212.32 C 348.57 212.73, 348.89 212.77, 349.11 213.00 L 349.11 215.03 L 349.79 215.71 L 349.79 218.42 L 350.47 219.09 L 350.47 222.48 L 351.14 223.16 L 351.14 241.44 L 350.47 242.12 L 350.47 245.50 L 349.79 246.18 L 349.79 248.21 L 349.11 248.89 L 349.11 250.92 L 348.44 251.60 L 348.44 252.95 L 347.76 253.63 C 347.76 254.08, 347.98 254.42, 347.76 254.98 C 347.53 255.55, 346.63 256.45, 346.40 257.02 C 346.18 257.58, 346.40 257.92, 346.40 258.37 L 345.73 259.05 L 345.73 259.72 C 345.50 259.95, 345.24 260.02, 345.05 260.40 C 344.82 260.85, 344.71 261.87, 344.37 262.43 C 344.03 263.00, 343.47 263.34, 343.02 263.79 L 343.02 264.46 L 336.92 270.56 L 336.25 270.56 L 334.89 271.91 L 333.54 271.91 L 332.86 272.59 L 326.09 272.59 L 325.41 271.91 L 324.06 271.91 L 323.38 271.24 L 322.70 271.24 L 320.67 269.21 L 319.99 269.21 L 317.96 267.17 C 317.96 266.95, 318.14 266.74, 317.96 266.50 C 317.40 265.71, 315.37 263.67, 314.58 262.43 C 313.79 261.19, 313.67 259.95, 313.22 259.05 C 312.77 258.14, 312.21 257.92, 311.87 257.02 C 311.53 256.11, 311.42 254.31, 311.19 253.63 C 311.05 253.22, 310.74 253.18, 310.51 252.95 L 310.51 251.60 L 309.84 250.92 L 309.84 249.57 L 309.16 248.89 L 309.16 246.18 L 308.48 245.50 L 308.48 242.12 L 307.80 241.44 L 307.80 223.16 L 308.48 222.48 L 308.48 219.09 L 309.16 218.42 L 309.16 215.71 L 309.84 215.03 L 309.84 213.00 L 310.51 212.32 C 310.51 211.87, 310.29 211.53, 310.51 210.97 C 310.74 210.40, 311.64 209.50, 311.87 208.94 C 312.09 208.37, 311.63 208.14, 311.87 207.58 C 312.21 206.79, 313.34 205.32, 313.90 204.20 C 314.46 203.07, 314.80 201.60, 315.25 200.81 C 315.68 200.06, 316.16 199.91, 316.61 199.45 L 316.61 198.78 L 320.67 194.71 L 321.35 194.71 C 321.80 194.26, 322.14 193.70, 322.70 193.36 C 323.27 193.02, 324.28 192.91, 324.73 192.68 C 325.12 192.49, 325.19 192.23, 325.41 192.01 L 328.12 192.01 L 328.80 191.33 Z"/>
+              <path class="ne" d="M 244.15 191.33 L 244.83 191.33 L 245.50 192.01 C 246.41 192.01, 247.42 191.78, 248.21 192.01 C 249.00 192.23, 249.79 193.13, 250.24 193.36 C 250.52 193.50, 250.70 193.36, 250.92 193.36 L 252.28 194.71 L 252.95 194.71 L 257.02 198.78 L 257.02 199.45 L 258.37 200.81 L 258.37 201.49 L 259.72 202.84 L 259.72 203.52 L 260.40 204.20 C 260.40 204.65, 260.16 204.99, 260.40 205.55 C 260.74 206.34, 262.09 208.15, 262.43 208.94 C 262.67 209.50, 262.43 209.84, 262.43 210.29 L 263.11 210.97 L 263.11 213.00 L 263.79 213.68 L 263.79 215.03 L 264.46 215.71 L 264.46 218.42 L 265.14 219.09 L 265.14 222.48 L 265.82 223.16 L 265.82 241.44 L 265.14 242.12 L 265.14 245.50 C 264.92 245.73, 264.57 245.76, 264.46 246.18 C 264.24 247.08, 264.01 250.02, 263.79 250.92 C 263.68 251.34, 263.34 251.37, 263.11 251.60 L 263.11 252.95 C 262.88 253.18, 262.57 253.22, 262.43 253.63 C 262.21 254.31, 262.32 255.66, 261.76 257.02 C 261.19 258.37, 259.50 260.85, 259.05 261.76 C 258.91 262.03, 259.22 262.19, 259.05 262.43 C 258.48 263.22, 256.23 265.71, 255.66 266.50 C 255.48 266.74, 255.66 266.95, 255.66 267.17 C 254.08 268.53, 251.82 270.56, 250.92 271.24 C 250.68 271.42, 250.47 271.24, 250.24 271.24 L 249.57 271.91 L 248.21 271.91 L 247.54 272.59 L 240.76 272.59 L 240.09 271.91 L 238.73 271.91 L 238.05 271.24 L 237.38 271.24 L 235.35 269.21 L 234.67 269.21 L 232.64 267.17 C 232.64 266.95, 232.81 266.74, 232.64 266.50 C 232.07 265.71, 229.82 263.22, 229.25 262.43 C 229.07 262.19, 229.39 262.03, 229.25 261.76 C 228.80 260.85, 227.11 258.37, 226.54 257.02 C 225.98 255.66, 226.09 254.31, 225.87 253.63 C 225.73 253.22, 225.41 253.18, 225.19 252.95 L 225.19 251.60 C 224.96 251.37, 224.62 251.34, 224.51 250.92 C 224.29 250.02, 224.06 247.08, 223.83 246.18 C 223.73 245.76, 223.38 245.73, 223.16 245.50 L 223.16 242.12 L 222.48 241.44 L 222.48 222.48 L 223.16 221.80 L 223.16 218.42 L 223.83 217.74 L 223.83 215.71 L 224.51 215.03 L 224.51 213.00 L 225.19 212.32 L 225.19 210.97 L 225.87 210.29 C 225.87 209.84, 225.63 209.50, 225.87 208.94 C 226.20 208.15, 227.56 206.34, 227.90 205.55 C 228.14 204.99, 227.90 204.65, 227.90 204.20 L 229.25 202.84 C 229.25 202.62, 229.09 202.42, 229.25 202.16 C 229.59 201.60, 230.94 200.02, 231.28 199.45 C 231.44 199.19, 231.28 199.00, 231.28 198.78 L 235.35 194.71 L 236.02 194.71 L 237.38 193.36 C 237.60 193.36, 237.78 193.50, 238.05 193.36 C 238.51 193.13, 239.18 192.23, 240.09 192.01 C 240.99 191.78, 242.34 192.01, 243.47 192.01 L 244.15 191.33 Z"/>
+            </g>
+          </g>
+        </svg>
+      `;
+
+      // Mount interactive Nera logos
+      document.querySelectorAll('.nera-logo-slot').forEach((slot) => {
+        const variant = slot.getAttribute('data-variant') || 'v-hitam';
+        slot.classList.add(variant);
+        slot.innerHTML = NERA_LOGO_SVG;
+      });
+
+      // Eye-tracking behavior
+      const LEFT = 42, RIGHT = 32, UP = 24, DOWN = 26, RAMP = 140;
+      const logos = Array.from(document.querySelectorAll('.nera-logo'));
+      function lookAt(x, y) {
+        logos.forEach((svg) => {
+          const r = svg.getBoundingClientRect();
+          if (r.width === 0 || r.height === 0) return;
+          const cx = r.left + r.width * 0.56;
+          const cy = r.top + r.height * 0.454;
+          const dx = x - cx;
+          const dy = y - cy;
+          const dist = Math.hypot(dx, dy) || 1;
+          const k = Math.min(1, dist / RAMP);
+          const ux = dx / dist;
+          const uy = dy / dist;
+          const tx = ux * (ux < 0 ? LEFT : RIGHT) * k;
+          const ty = uy * (uy < 0 ? UP : DOWN) * k;
+          const eyes = svg.querySelector('.nera-eyes');
+          if (eyes) eyes.setAttribute('transform', 'translate(' + tx.toFixed(1) + ' ' + ty.toFixed(1) + ')');
+        });
+      }
+      window.addEventListener('mousemove', (e) => lookAt(e.clientX, e.clientY));
+      window.addEventListener('touchmove', (e) => {
+        if (e.touches[0]) lookAt(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+      window.addEventListener('touchstart', (e) => {
+        if (e.touches[0]) lookAt(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+      document.addEventListener('mouseleave', () => {
+        logos.forEach((s) => {
+          const eyes = s.querySelector('.nera-eyes');
+          if (eyes) eyes.setAttribute('transform', 'translate(0 0)');
+        });
+      });
+
+      // Portfolio Items (Real Cloudinary Assets + Website UMKM Slot)
+      const PORTFOLIO_ITEMS = [
+        {
+          id: 'vid-talkinghead',
+          category: 'video',
+          badge: 'VIDEO AI',
+          title: 'Talking Head AI',
+          subtitle: 'Konten Presenter Sosmed',
+          desc: 'Konten video presenter AI bergaya natural untuk edukasi, promosi produk, dan personal branding di media sosial.',
+          src: 'https://res.cloudinary.com/dcvxupwjd/video/upload/v1796784328/ebe91f06-3971-4720-8eef-8f69154e7719_n4ycyb.webm',
+          ctaKey: 'video'
+        },
+        {
+          id: 'vid-stickman',
+          category: 'video',
+          badge: 'VIDEO AI',
+          title: '2D BG & 3D Stickman',
+          subtitle: 'Storytelling Animasi',
+          desc: 'Konten storytelling visual unik memadukan background 2D dan karakter 3D stickman—cocok untuk konten edukasi viral.',
+          src: 'https://res.cloudinary.com/dcvxupwjd/video/upload/v1796785377/apa_yang_terjadi_ketika_kita_terhisap_fk3wxz.webm',
+          ctaKey: 'video'
+        },
+        {
+          id: 'poster-dimsum',
+          category: 'poster',
+          badge: 'POSTER DESIGN',
+          title: 'Chicken Dim Sum',
+          subtitle: 'Advertising F&B',
+          desc: 'Visual iklan kuliner berkualitas studio yang menggugah selera untuk promosi UMKM makanan dan katalog menu.',
+          src: 'https://res.cloudinary.com/dcvxupwjd/image/upload/v1796785956/Chicken_dim_sum_advertising_photo_8757454d_2K_o1ewzl.webp',
+          ctaKey: 'poster'
+        },
+        {
+          id: 'poster-burger',
+          category: 'poster',
+          badge: 'POSTER DESIGN',
+          title: 'Burger Beef Jumbo',
+          subtitle: 'Poster Promo F&B',
+          desc: 'Poster promosi produk F&B dengan komposisi kontras tinggi, siap langsung dipakai untuk feed dan iklan sosmed.',
+          src: 'https://res.cloudinary.com/dcvxupwjd/image/upload/v1796785952/Burger_Keju_Beef_Jumbo_Poster_f0d80c5d_qyy2sn.webp',
+          ctaKey: 'poster'
+        },
+        {
+          id: 'poster-exam',
+          category: 'poster',
+          badge: 'POSTER DESIGN',
+          title: 'Exam Announcement',
+          subtitle: 'Poster Pengumuman',
+          desc: 'Desain poster pengumuman yang rapi, mudah dibaca, dan profesional untuk kebutuhan lembaga maupun acara.',
+          src: 'https://res.cloudinary.com/dcvxupwjd/image/upload/v1796785950/Exam_announcement_poster_design_7ec991e2_tn2un7.webp',
+          ctaKey: 'poster'
+        },
+        {
+          id: 'poster-kopisusu',
+          category: 'poster',
+          badge: 'POSTER DESIGN',
+          title: 'Kopi Susu WAI',
+          subtitle: 'Poster Promo Kafe',
+          desc: 'Poster promo kafe bernuansa hangat dengan headline besar, label promo, dan tombol ajakan pesan, siap dipakai untuk feed maupun story.',
+          src: 'https://res.cloudinary.com/dcvxupwjd/image/upload/v1796787524/generated_image_3c61921c-2cb1-4482-9b3b-6f3fe3365628_d7biw1.webp',
+          ctaKey: 'poster'
+        },
+        {
+          id: 'web-umkm-slot',
+          category: 'website',
+          badge: 'WEB DESIGN',
+          title: 'Website UMKM',
+          subtitle: 'Demo Segera Hadir',
+          desc: 'Website profil bisnis UMKM yang ringan, responsif di HP, dilengkapi katalog produk dan tombol pemesanan langsung.',
+          src: '',
+          ctaKey: 'website'
+        }
+      ];
+
+      const HERO_VIDEOS = [PORTFOLIO_ITEMS[0], PORTFOLIO_ITEMS[1]];
+      let activeHeroIdx = 0;
+      let activeFilter = 'all';
+
+      // Hero Video Switcher
+      const heroVideoEl = document.getElementById('heroPreviewVideo');
+      const heroLabelEl = document.getElementById('heroVideoLabel');
+      const heroWatchSoundBtn = document.getElementById('heroWatchSoundBtn');
+
+      document.querySelectorAll('.hero-vid-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-hero-vid')) || 0;
+          activeHeroIdx = idx;
+          const item = HERO_VIDEOS[idx];
+          heroVideoEl.poster = item.src.replace(/\.webm$/, '.jpg');
+          heroVideoEl.src = item.src;
+          heroVideoEl.play().catch(() => {});
+          heroLabelEl.textContent = item.title;
+
+          document.querySelectorAll('.hero-vid-btn').forEach((b) => {
+            const isSel = Number(b.getAttribute('data-hero-vid')) === idx;
+            b.className = isSel
+              ? 'hero-vid-btn px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full text-[8px] sm:text-[10px] font-mono font-semibold bg-nera-snow text-nera-ink transition-colors'
+              : 'hero-vid-btn px-1.5 sm:px-2.5 py-0.5 sm:py-1 rounded-full text-[8px] sm:text-[10px] font-mono font-semibold text-nera-snow/75 hover:text-nera-snow transition-colors';
+          });
+        });
+      });
+
+      heroWatchSoundBtn.addEventListener('click', () => {
+        openMediaModal(HERO_VIDEOS[activeHeroIdx]);
+      });
+
+      // Render Selected Works Grid (Reference: White rounded cards inside dark container with circular arrow badge)
+      const portfolioGrid = document.getElementById('portfolioGrid');
+
+      function renderPortfolio() {
+        const filtered = activeFilter === 'all'
+          ? PORTFOLIO_ITEMS
+          : PORTFOLIO_ITEMS.filter((item) => item.category === activeFilter);
+
+        portfolioGrid.innerHTML = filtered.map((item) => {
+          if (item.category === 'video') {
+            return `
+              <article class="rounded-2xl bg-nera-snow text-nera-ink p-2.5 sm:p-4 card-lift flex flex-col justify-between gap-2.5 sm:gap-3.5 min-w-0 cursor-pointer group" data-preview-id="${item.id}">
+                <div>
+                  <span class="font-mono text-[9px] sm:text-[10px] uppercase tracking-wider text-nera-muted">${item.badge}</span>
+                  <h3 class="font-display font-extrabold uppercase text-sm sm:text-lg leading-tight text-nera-ink mt-0.5 break-words">${item.title}</h3>
+                  <p class="text-[11px] sm:text-xs text-nera-muted leading-snug">${item.subtitle}</p>
+                </div>
+                <div class="relative aspect-[4/3] rounded-xl overflow-hidden bg-nera-ink">
+                  <video src="${item.src}" poster="${item.src.replace(/\.webm$/, '.jpg')}" class="w-full h-full object-cover" muted loop playsinline preload="metadata" autoplay></video>
+                  <span class="absolute bottom-1.5 right-1.5 sm:bottom-2.5 sm:right-2.5 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-nera-snow text-nera-ink flex items-center justify-center shadow-md group-hover:bg-nera-ink group-hover:text-nera-snow transition-colors">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </span>
+                </div>
+              </article>
+            `;
+          }
+
+          if (item.category === 'poster') {
+            return `
+              <article class="rounded-2xl bg-nera-snow text-nera-ink p-2.5 sm:p-4 card-lift flex flex-col justify-between gap-2.5 sm:gap-3.5 min-w-0 cursor-pointer group" data-preview-id="${item.id}">
+                <div>
+                  <span class="font-mono text-[9px] sm:text-[10px] uppercase tracking-wider text-nera-muted">${item.badge}</span>
+                  <h3 class="font-display font-extrabold uppercase text-sm sm:text-lg leading-tight text-nera-ink mt-0.5 break-words">${item.title}</h3>
+                  <p class="text-[11px] sm:text-xs text-nera-muted leading-snug">${item.subtitle}</p>
+                </div>
+                <div class="relative aspect-[4/3] rounded-xl overflow-hidden bg-nera-paper media-skeleton">
+                  <img src="${item.src}" alt="${item.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                  <span class="absolute bottom-1.5 right-1.5 sm:bottom-2.5 sm:right-2.5 w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-nera-snow text-nera-ink flex items-center justify-center shadow-md group-hover:bg-nera-ink group-hover:text-nera-snow transition-colors">
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </span>
+                </div>
+              </article>
+            `;
+          }
+
+          // Website UMKM slot
+          return `
+            <article class="rounded-2xl bg-nera-snow text-nera-ink p-2.5 sm:p-4 card-lift flex flex-col justify-between gap-2.5 sm:gap-3.5 min-w-0 cursor-pointer group" data-open-order="website">
+              <div>
+                <span class="font-mono text-[9px] sm:text-[10px] uppercase tracking-wider text-nera-muted">${item.badge}</span>
+                <h3 class="font-display font-extrabold uppercase text-sm sm:text-lg leading-tight text-nera-ink mt-0.5 break-words">${item.title}</h3>
+                <p class="text-[11px] sm:text-xs text-nera-muted leading-snug">${item.subtitle}</p>
+              </div>
+              <div class="relative aspect-[4/3] rounded-xl bg-nera-paper ink-border p-2.5 sm:p-4 flex flex-col justify-between">
+                <div class="flex gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-nera-ink/25"></span>
+                  <span class="w-2 h-2 rounded-full bg-nera-ink/25"></span>
+                  <span class="w-2 h-2 rounded-full bg-nera-ink/25"></span>
+                </div>
+                <div class="space-y-2">
+                  <div class="h-2.5 sm:h-3 w-3/5 sm:w-28 rounded bg-nera-ink/80"></div>
+                  <div class="h-2 w-full rounded bg-nera-ink/15"></div>
+                  <div class="h-2 w-3/4 rounded bg-nera-ink/15"></div>
+                </div>
+                <span class="self-end w-7 h-7 sm:w-9 sm:h-9 rounded-full bg-nera-ink text-nera-snow flex items-center justify-center group-hover:scale-105 transition-transform">
+                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </span>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        portfolioGrid.querySelectorAll('[data-preview-id]').forEach((el) => {
+          el.addEventListener('click', () => {
+            const id = el.getAttribute('data-preview-id');
+            const found = PORTFOLIO_ITEMS.find((i) => i.id === id);
+            if (found) openMediaModal(found);
+          });
+        });
+
+        portfolioGrid.querySelectorAll('[data-open-order]').forEach((el) => {
+          el.addEventListener('click', () => openOrderModal(el.getAttribute('data-open-order')));
+        });
+
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      // Portfolio Filter Tabs
+      document.querySelectorAll('.portfolio-tab').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          activeFilter = tab.getAttribute('data-filter') || 'all';
+          document.querySelectorAll('.portfolio-tab').forEach((t) => {
+            const isSel = t === tab;
+            t.setAttribute('aria-selected', String(isSel));
+            t.className = isSel
+              ? 'portfolio-tab btn-press px-4 py-2 min-h-[40px] rounded-full font-mono text-xs font-semibold uppercase tracking-wider bg-nera-snow text-nera-ink'
+              : 'portfolio-tab btn-press px-4 py-2 min-h-[40px] rounded-full font-mono text-xs font-semibold uppercase tracking-wider bg-white/10 text-nera-snow/80 hover:bg-white/20';
+          });
+          renderPortfolio();
+        });
+      });
+
+      // Media Modal Logic
+      const mediaModal = document.getElementById('mediaModal');
+      const mediaModalBadge = document.getElementById('mediaModalBadge');
+      const mediaModalTitle = document.getElementById('mediaModalTitle');
+      const mediaModalBody = document.getElementById('mediaModalBody');
+      const mediaModalDesc = document.getElementById('mediaModalDesc');
+      const mediaModalCta = document.getElementById('mediaModalCta');
+      const closeMediaModalBtn = document.getElementById('closeMediaModal');
+      let currentModalCtaKey = 'kelas';
+
+      function openMediaModal(item) {
+        currentModalCtaKey = item.ctaKey || 'kelas';
+        mediaModalBadge.textContent = item.badge;
+        mediaModalTitle.textContent = item.title;
+        mediaModalDesc.textContent = item.desc;
+
+        if (item.category === 'video') {
+          mediaModalBody.innerHTML = `<video src="${item.src}" controls autoplay playsinline class="w-full max-h-[68vh] object-contain"></video>`;
+        } else {
+          mediaModalBody.innerHTML = `<img src="${item.src}" alt="${item.title}" class="max-w-full max-h-[70vh] object-contain">`;
+        }
+
+        mediaModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeMediaModal() {
+        mediaModal.classList.add('hidden');
+        mediaModalBody.innerHTML = '';
+        document.body.style.overflow = '';
+      }
+
+      closeMediaModalBtn.addEventListener('click', closeMediaModal);
+      mediaModal.addEventListener('click', (e) => {
+        if (e.target === mediaModal) closeMediaModal();
+      });
+      mediaModalCta.addEventListener('click', () => {
+        closeMediaModal();
+        openOrderModal(currentModalCtaKey);
+      });
+
+      // Order Modal Logic
+      const orderModal = document.getElementById('orderModal');
+      const closeOrderModalBtn = document.getElementById('closeOrderModal');
+      const orderPackage = document.getElementById('orderPackage');
+      const orderName = document.getElementById('orderName');
+      const orderNote = document.getElementById('orderNote');
+      const orderPreviewText = document.getElementById('orderPreviewText');
+      const orderForm = document.getElementById('orderForm');
+      const orderToast = document.getElementById('orderToast');
+      const orderEmail = document.getElementById('orderEmail');
+      const orderToastText = document.getElementById('orderToastText');
+      const orderSubmitBtn = orderForm.querySelector('button[type="submit"]');
+      const orderSubmitLabel = document.getElementById('orderSubmitLabel');
+
+      // Pendaftaran dikirim ke email lewat Formspree (ID sama dengan website Nera Project lama)
+      const FORMSPREE_ID = 'xpqgvgov';
+
+      const PACKAGE_LABELS = {
+        kelas: 'Kelas AI Nera (Promo Rp 149.000 dari Rp 349.000)',
+        poster: 'Jasa Pembuatan Poster (Mulai Rp 15.000/desain)',
+        video: 'Jasa Pembuatan Video AI Sosmed (Mulai Rp 50.000/project)',
+        website: 'Jasa Pembuatan Website Portofolio UMKM (Mulai Rp 350.000)'
+      };
+
+      function updateOrderPreview() {
+        const nama = orderName.value.trim() || '[Nama Kamu]';
+        const paket = PACKAGE_LABELS[orderPackage.value] || PACKAGE_LABELS.kelas;
+        const catatan = orderNote.value.trim();
+        let msg = `Halo Nera! Saya ${nama}.\nSaya tertarik dengan: ${paket}.`;
+        if (catatan) msg += `\nCatatan: ${catatan}`;
+        msg += `\nMohon info langkah selanjutnya ya!`;
+        orderPreviewText.textContent = msg;
+      }
+
+      function openOrderModal(pkgKey) {
+        if (pkgKey && PACKAGE_LABELS[pkgKey]) {
+          orderPackage.value = pkgKey;
+        }
+        orderToast.classList.add('hidden');
+        updateOrderPreview();
+        orderModal.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeOrderModal() {
+        orderModal.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('[data-open-order]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          closeMobileMenu();
+          openOrderModal(btn.getAttribute('data-open-order'));
+        });
+      });
+
+      closeOrderModalBtn.addEventListener('click', closeOrderModal);
+      orderModal.addEventListener('click', (e) => {
+        if (e.target === orderModal) closeOrderModal();
+      });
+      orderPackage.addEventListener('change', updateOrderPreview);
+      orderName.addEventListener('input', updateOrderPreview);
+      orderNote.addEventListener('input', updateOrderPreview);
+
+      function showOrderToast(text, isError) {
+        orderToastText.textContent = text;
+        orderToast.classList.toggle('bg-red-700', !!isError);
+        orderToast.classList.toggle('bg-nera-ink', !isError);
+        orderToast.classList.remove('hidden');
+      }
+
+      orderForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        updateOrderPreview();
+        const text = orderPreviewText.textContent;
+        const nama = orderName.value.trim();
+        orderSubmitBtn.disabled = true;
+        orderSubmitBtn.classList.add('opacity-60');
+        orderSubmitLabel.textContent = 'Mengirim...';
+        try {
+          const res = await fetch('https://formspree.io/f/' + FORMSPREE_ID, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+              Nama: nama,
+              email: orderEmail.value.trim(),
+              Program_Layanan: PACKAGE_LABELS[orderPackage.value] || orderPackage.value,
+              Catatan: orderNote.value.trim() || '-',
+              Pesan_Lengkap: text,
+              _subject: 'Pendaftaran Baru Nera: ' + (PACKAGE_LABELS[orderPackage.value] || orderPackage.value)
+            })
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          showOrderToast('Pendaftaran terkirim! Terima kasih, ' + nama + '. Kami akan membalas ke email kamu.', false);
+          orderForm.reset();
+          updateOrderPreview();
+        } catch (err) {
+          console.error('Gagal kirim pendaftaran:', err);
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+          } else {
+            fallbackCopy(text);
+          }
+          showOrderToast('Gagal terkirim. Pesanmu sudah disalin, coba lagi atau tempel ke WhatsApp/DM Nera.', true);
+        } finally {
+          orderSubmitBtn.disabled = false;
+          orderSubmitBtn.classList.remove('opacity-60');
+          orderSubmitLabel.textContent = 'Kirim Pendaftaran';
+        }
+      });
+
+      function fallbackCopy(text) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (err) {}
+        document.body.removeChild(ta);
+      }
+
+      // Header: sembunyi saat scroll ke bawah, muncul lagi saat scroll ke atas
+      (function () {
+        const header = document.getElementById('siteHeader');
+        const menu = document.getElementById('mobileMenu');
+        let lastY = 0;
+        let ticking = false;
+        function onScroll() {
+          const y = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
+          const menuOpen = menu && !menu.classList.contains('hidden');
+          if (y <= header.offsetHeight || menuOpen) {
+            header.classList.remove('header-hidden');
+          } else if (y > lastY + 4) {
+            header.classList.add('header-hidden');
+          } else if (y < lastY - 4) {
+            header.classList.remove('header-hidden');
+          }
+          lastY = y;
+          ticking = false;
+        }
+        document.addEventListener('scroll', () => {
+          if (!ticking) { window.requestAnimationFrame(onScroll); ticking = true; }
+        }, { passive: true, capture: true });
+      })();
+
+      // Mobile Menu
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      function closeMobileMenu() {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+      }
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', !isHidden);
+        mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      // Escape key closes modals
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (!mediaModal.classList.contains('hidden')) closeMediaModal();
+          if (!orderModal.classList.contains('hidden')) closeOrderModal();
+        }
+      });
+
+      // Init
+      renderPortfolio();
+      updateOrderPreview();
+      if (window.lucide) window.lucide.createIcons();
+    })();
+  </script>
+</body>
+</html>
