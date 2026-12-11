@@ -102,6 +102,19 @@
       0%, 94%, 100% { transform: scaleY(1); }
       97% { transform: scaleY(0.1); }
     }
+    .nera-logo-still, .nera-logo-anim { overflow: visible; display: block; }
+    .nera-look { animation: nlook 6s infinite; }
+    .nera-blink2 { transform-origin: 0 232px; transform-box: view-box; animation: nblink2 6s infinite linear; }
+    @keyframes nlook {
+      0%, 11.67% { transform: translateX(0); animation-timing-function: ease-in-out; }
+      18.33%, 35% { transform: translateX(-38px); animation-timing-function: ease-in-out; }
+      43.33%, 60% { transform: translateX(30px); animation-timing-function: ease-in-out; }
+      66.67%, 100% { transform: translateX(0); animation-timing-function: ease-in-out; }
+    }
+    @keyframes nblink2 {
+      0%, 25.83%, 30.83%, 74.17%, 79.67%, 100% { transform: scaleY(1); }
+      27.5%, 28.67%, 75.83%, 77.5% { transform: scaleY(0.08); }
+    }
     .v-hitam .nb { fill: #0F0F0F; }
     .v-hitam .ne { fill: #FFFAFA; }
     .v-putih .nb { fill: #FFFAFA; }
@@ -138,7 +151,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[76px] flex items-center justify-between gap-4">
       <a href="#top" class="flex items-center gap-2.5 shrink-0" aria-label="Nera Beranda">
         <span class="w-9 h-9 flex items-center justify-center">
-          <span class="nera-logo-slot w-full h-full" data-variant="v-hitam"></span>
+          <span class="nera-logo-slot w-full h-full" data-variant="v-hitam" data-mode="diam"></span>
         </span>
         <div class="leading-none">
           <span class="font-display font-extrabold text-xl tracking-tight block text-nera-ink">NERA</span>
@@ -332,7 +345,6 @@
                 <div class="w-28 h-28 sm:w-32 sm:h-32 flex items-center justify-center">
                   <span class="nera-logo-slot w-full h-full" data-variant="v-putih"></span>
                 </div>
-                <p class="font-mono text-[11px] uppercase tracking-widest text-nera-snow/70">Gerakkan Kursor Kamu</p>
               </div>
             </div>
 
@@ -651,7 +663,7 @@
             <!-- Center Interactive Mascot Circle (Reference: Sun Emblem Circle) -->
             <div class="lg:col-span-3 flex justify-center">
               <div class="w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-nera-ink p-7 flex items-center justify-center shadow-lg">
-                <span class="nera-logo-slot w-full h-full" data-variant="v-putih"></span>
+                <span class="nera-logo-slot w-full h-full" data-variant="v-putih" data-mode="animasi"></span>
               </div>
             </div>
 
@@ -792,8 +804,15 @@
       // Mount interactive Nera logos
       document.querySelectorAll('.nera-logo-slot').forEach((slot) => {
         const variant = slot.getAttribute('data-variant') || 'v-hitam';
+        const mode = slot.getAttribute('data-mode');
         slot.classList.add(variant);
-        slot.innerHTML = NERA_LOGO_SVG;
+        if (mode === 'diam') {
+          slot.innerHTML = NERA_LOGO_SVG.replace('class="nera-logo ', 'class="nera-logo-still ').replace('class="nera-blink"', '').replace('class="nera-eyes"', '');
+        } else if (mode === 'animasi') {
+          slot.innerHTML = NERA_LOGO_SVG.replace('class="nera-logo ', 'class="nera-logo-anim ').replace('class="nera-blink"', 'class="nera-blink2"').replace('class="nera-eyes"', 'class="nera-look"');
+        } else {
+          slot.innerHTML = NERA_LOGO_SVG;
+        }
       });
 
       // Eye-tracking behavior
